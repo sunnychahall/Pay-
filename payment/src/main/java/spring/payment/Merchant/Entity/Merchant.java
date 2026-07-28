@@ -2,6 +2,7 @@ package spring.payment.Merchant.Entity;
 
 
 import jakarta.persistence.*;
+import lombok.*;
 import spring.payment.Common.Enums.BusinessType;
 import spring.payment.Common.Enums.MerchantStatus;
 
@@ -9,8 +10,11 @@ import java.util.UUID;
 
 @Entity
 @Table(name = "merchant")
-
-
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Merchant {
 
 

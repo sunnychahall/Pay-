@@ -1,6 +1,7 @@
 package spring.payment.Merchant.Entity;
 
 import jakarta.persistence.*;
+import lombok.*;
 import spring.payment.Common.Enums.UserRole;
 
 import java.util.UUID;
@@ -8,6 +9,11 @@ import java.util.UUID;
 
 @Entity
 @Table(name = "app_user")
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class AppUser {
 
     @Id
